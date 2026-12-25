@@ -152,3 +152,42 @@ body {
         font-size: 14px;
     }
 }
+
+body {
+    display: block !important;
+    margin: 0 !important;
+    margin-top: 0 !important;
+    padding: 30px 15px !important;
+    min-height: 100vh;
+}
+
+.container {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 25px !important;
+    width: 100% !important;
+    max-width: 1000px !important;
+    margin: 30px auto 60px !important;
+}
+
+.container .card {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+}
+
+.mother {
+    display: flex !important;
+    width: 100% !important;
+    max-width: 1000px !important;
+    height: auto !important;
+    min-height: 200px;
+    margin: 30px auto !important;
+}
+
+@media (max-width: 650px) {
+    .container {
+        grid-template-columns: 1fr !important;
+    }
+}
+
